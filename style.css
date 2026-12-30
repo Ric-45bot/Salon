@@ -1,0 +1,277 @@
+body{
+    background-color: white;
+    margin:0px ;
+
+}
+header{
+    background-color:rgb(233, 183, 223);
+    padding-top: 0px;
+    border-radius: 14px;
+    padding: 10px;
+    color: rgb(116, 30, 30);
+ justify-content: center;
+}
+.u{
+    margin-top: 0;
+    padding-left: 14px;
+    font-size: 35px;
+    color: blanchedalmond;
+    text-align: center;
+}
+.un{
+    background-color: rgb(239, 157, 215);
+    padding: 8px 8px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: rgb(99, 50, 50);
+}
+.a{
+    width: 100%;
+    display: block;
+    height: 600px;
+    gap: 50px;
+}
+.b{
+    position: absolute;
+    bottom: 60%;
+    left: 50%;
+    right: 13%;
+    height: 20%;
+
+}
+.c{
+    position: absolute;
+    bottom: 2%;
+    right: 50%;
+    height: 90%;
+}
+.trois{
+    
+    display: flex;
+    gap: 30px;justify-content: center;
+    
+}
+
+
+
+
+
+
+
+
+footer{
+    background-color:  rgb(239, 157, 215);
+    color: white;
+    text-align: center; 
+}
+
+
+
+/* Section des services */
+.services-section {
+    padding: 40px 20px;
+    background: #fffafa;
+    font-family: Arial, sans-serif;
+    background-image: url(fond2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.services-section h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #49313d;
+}
+
+.services-intro {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* Conteneur des cartes */
+.services-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Chaque carte */
+.service-card {
+    position: relative;
+    border-radius: 25px;
+    overflow: hidden;
+    height: 300px;
+}
+
+/* Images */
+.service-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    object-position: center;
+}
+
+/* Informations sur les images */
+.service-info {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.88);
+    padding: 12px 20px;
+    border-radius: 50px;
+    gap: 12px;
+}
+
+/* Icônes */
+.service-icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    border-radius: 50%;
+    background: #f8e9ee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+/* Textes */
+.service-text h3 {
+    margin: 0 0 5px;
+    color: #49313d;
+    font-size: 20px;
+}
+
+.service-text p {
+    margin: 0;
+    color: #555;
+    font-size: 12px;
+}
+
+/* Adaptation aux téléphones */
+@media (max-width: 600px) {
+    .services-container {
+        width: 100%;
+    }
+
+    .service-card {
+        height: 160px;
+    }
+
+    .service-info {
+        left: 8px;
+        padding: 8px 12px;
+        gap: 8px;
+    }
+
+    .service-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 20px;
+    }
+
+    .service-text h3 {
+        font-size: 16px;
+    }
+
+    .service-text p {
+        font-size: 10px;
+    }
+}
+.cinq{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-decoration: underline;
+    color: rgb(238, 138, 14);
+}
+.champ {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;}
+    .champ input {
+    padding: 13px 150px;
+    background: #f9f9fa;
+    border: 1.5px solid #1a2438;
+    border-radius: 10px;
+    color: black;
+    font-size: 0.95em;
+    width: 20%;
+    height: 6px;
+}
+
+button {
+    background: linear-gradient(135deg, #f71120, hsl(307, 63%, 64%));
+    color: black;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 10px;
+    font-size: 1em;
+    font-weight: 700;
+    width: 80%;
+    height: 10px;
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.35);
+    justify-content: center;
+    display: flex;
+    padding-bottom: 25px;
+    padding-top: 12px;
+}
+#formulaire{
+    padding-left: 20%;
+}
+label{
+    font-size: 25px;
+}
+.z{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+th ,td {
+    border: 1px solid white;
+    gap: 15px;
+    padding: 8px 5px;
+}
+th:nth-child(1){background-color: #d65172; }
+th:nth-child(2){background-color: #dc3b76; }
+th:nth-child(3){background-color: #d27eb1; }
+th:nth-child(4){background-color: #d3a2ce; }
+th:nth-child(5){background-color: #e3d0e3; }
+th:nth-child(6){background-color: #e8e4ea; }
+
+.bb{
+    position: relative;
+    width: 100%;
+}
+
+#formRendevous{
+position: absolute;
+top: 15%;
+left: 15%;
+}
+.ba{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.bc{
+    position: absolute;
+    left: 15%;
+    top: 5%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.bd{
+    position: absolute;
+    top: 20%;
+    left: 10%;
+}
